@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Music Player - project</title>
+	<script src="https://cdn.tailwindcss.com"></script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+	<link rel="stylesheet" href="style.css" />
+</head>
+<body class="h-screen bg-gradient-to-br from-gray-200 to-blue-100 py-10 font-mono">
+	<div class="music-player-container p-5 bg-gray-100 w-[488px] mx-auto h-full rounded-[40px] shadow-lg shadow-gray-800/50 p-[30px] overflow-y-scroll no-scrollbar">
+		<div class="music-info mb-8">
+			<div class="cover-art w-full mb-6 overflow-hidden shadow-lg shadow-gray-800/50 aspect-square max bg-red-400 rounded-[40px]">
+				<img class="w-full h-full" src="" alt="" id="cover-song">
+			</div>
+			<h3 class="font-bold text-xl mb-2 text-gray-800" id="music-title"></h3>
+			<h4 class="font-semibold text-gray-500 text-lg" id="artist-name">Artist name</h4>
+		</div>
+
+		<!-- progress -->
+		<div class="proggress-container">
+			<div class="proggress-bar mb-2 h-3 rounded-2xl bg-gradient-to-br from-gray-300 to-blue-100 overflow-hidden">
+				<div class="proggress h-full w-0 bg-blue-600 transition-all" id="proggress"></div>
+			</div>
+
+			<div class="time-container flex items-center justify-between mb-10">
+				<span class="font-semibold text-gray-600" id="current-duration">0:00</span>
+				<span class="font-semibold text-gray-600" id="total-duration">0:00</span>
+			</div>
+		</div>
+
+		<!-- actions -->
+		<div class="actions-container flex items-center justify-evenly mb-20">
+			<button class="w-10 h-10 flex items-center justify-center group" id="prev-btn">
+				<i class="bi bi-caret-left-fill text-3xl group-hover:scale-[1.1]"></i>
+			</button>
+			<button class="w-10 h-10 flex items-center justify-center group" id="playback-btn">
+				<i class="bi bi-play-fill text-6xl text-blue-600 group-hover:text-blue-700 group-hover:scale-[1.1]" id="icon-playback"></i>
+			</button>
+			<button class="w-10 h-10 flex items-center justify-center group" id="next-btn">
+				<i class="bi bi-caret-right-fill text-3xl group-hover:scale-[1.1]"></i>
+			</button>
+		</div>
+
+		<!-- artist info -->
+		<div class="artist-info">
+			<h4 class="text-xl font-semibold mb-2">Tentang artist</h4>
+			<div class="cover-artist-container aspect-[3/2] rounded-2xl overflow-hidden">
+				<img class="w-full h-full" src="" alt="" id="artist-cover" />
+			</div>
+		</div>
+	</div>
+	<script type="module" src="./js/interactive.js"></script>
+	<script type="module" src="./js/logic.js"></script>
+</body>
+</html>
